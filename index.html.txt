@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Will You Be Mine?</title>
+<style>
+body {
+    text-align: center;
+    background-color: pink;
+    font-family: Arial;
+}
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+}
+#noBtn {
+    position: absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>Will You Be Mine? 💖</h1>
+
+<button onclick="yesClicked()">YES 💕</button>
+<button id="noBtn" onmouseover="moveButton()">NO 😜</button>
+
+<script>
+function yesClicked() {
+    alert("YAYYY!! I love you 💖");
+}
+
+function moveButton() {
+    var x = Math.random() * window.innerWidth;
+    var y = Math.random() * window.innerHeight;
+    document.getElementById("noBtn").style.left = x + "px";
+    document.getElementById("noBtn").style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
